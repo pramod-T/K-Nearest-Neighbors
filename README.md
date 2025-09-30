@@ -1,7 +1,7 @@
 # K-Nearest Neighbors (KNN) from Scratch 
-This project implements the K-Nearest Neighbors (KNN) algorithm from scratch (without scikit-learn) and applies it to the Diabetes Dataset.
+This project implements the K-Nearest Neighbors (KNN) algorithm from scratch for Classification (without scikit-learn) and applies it to the Diabetes Dataset.
 
-The K-Nearest Neighbors (KNN) algorithm is a lazy learning algorithm that makes predictions based on the similarity of data points. Unlike other models, it does not learn explicit parameters during training. Instead, it stores all the training data and uses it directly when making predictions.
+The K-Nearest Neighbors (KNN) algorithm is a lazy learning algorithm that makes predictions based on the similarity of data points. Unlike other models, it does not learn explicit parameters during training. Instead, it stores all the training data and uses it directly when making predictions. **KNN is a Supervised learning algorithm which can be used for both Classification as well as Regression.**
 
 Step-by-Step Process:
 - Choose K → Select the number of nearest neighbors (e.g., K = 3 or 5).
